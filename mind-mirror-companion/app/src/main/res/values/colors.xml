@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core App Colors -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Dark High-Contrast Backgrounds -->
+    <color name="app_background">#121619</color>
+    <color name="header_background">#1E252B</color>
+    <color name="surface_card">#273038</color>
+
+    <!-- Connection Status Indicators -->
+    <color name="status_connected">#00E676</color>
+    <color name="status_connecting">#FFD600</color>
+    <color name="status_reconnecting">#FF9100</color>
+    <color name="status_disconnected">#FF1744</color>
+
+    <!-- State Specific Accent & Fill Colors (High Contrast) -->
+    <!-- IDLE: Slate Neutral Gray -->
+    <color name="state_idle_bg">#263238</color>
+    <color name="state_idle_card">#37474F</color>
+    <color name="state_idle_accent">#90A4AE</color>
+
+    <!-- YES: Vibrant Emerald Green -->
+    <color name="state_yes_bg">#003816</color>
+    <color name="state_yes_card">#005723</color>
+    <color name="state_yes_accent">#00E676</color>
+
+    <!-- NO: Vivid Crimson Red -->
+    <color name="state_no_bg">#4A0007</color>
+    <color name="state_no_card">#7A000C</color>
+    <color name="state_no_accent">#FF1744</color>
+
+    <!-- WATER: Deep Electric Blue -->
+    <color name="state_water_bg">#002B49</color>
+    <color name="state_water_card">#004677</color>
+    <color name="state_water_accent">#00B0FF</color>
+
+    <!-- HELP: Emergency Crimson Alert -->
+    <color name="state_help_bg">#520900</color>
+    <color name="state_help_card">#850E00</color>
+    <color name="state_help_accent">#FF3D00</color>
+
+    <!-- FOOD: Warm Amber / Golden -->
+    <color name="state_food_bg">#3E2723</color>
+    <color name="state_food_card">#5D3600</color>
+    <color name="state_food_accent">#FFAB00</color>
+
+    <!-- PAIN: Deep Magenta / Wine Red -->
+    <color name="state_pain_bg">#3E002B</color>
+    <color name="state_pain_card">#6A004A</color>
+    <color name="state_pain_accent">#FF4081</color>
+
+    <!-- MEDICINE: Medical Teal / Mint -->
+    <color name="state_medicine_bg">#00332C</color>
+    <color name="state_medicine_card">#004D40</color>
+    <color name="state_medicine_accent">#1DE9B6</color>
+
+    <!-- BATHROOM: Deep Indigo / Violet -->
+    <color name="state_bathroom_bg">#1A184D</color>
+    <color name="state_bathroom_card">#2C2673</color>
+    <color name="state_bathroom_accent">#7C4DFF</color>
+
+    <!-- FIRE: Flame Orange / Emergency Red -->
+    <color name="state_fire_bg">#4D0E00</color>
+    <color name="state_fire_card">#7A1600</color>
+    <color name="state_fire_accent">#FF5722</color>
+
+    <!-- NOT DETECTED: Warning Amber / Charcoal Slate -->
+    <color name="state_not_detected_bg">#2D241E</color>
+    <color name="state_not_detected_card">#423225</color>
+    <color name="state_not_detected_accent">#FF9800</color>
+</resources>

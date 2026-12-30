@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MIND MIRROR</string>
+    <string name="subtitle_companion">ASSISTIVE RECEIVER</string>
+    
+    <!-- Connection States -->
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_reconnecting">Reconnecting…</string>
+
+    <!-- Buttons & Labels -->
+    <string name="btn_select_device">Select ESP32</string>
+    <string name="btn_reconnect">Reconnect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="no_device_selected">No ESP32 Selected</string>
+    <string name="dialog_title_select_device">Select Paired ESP32</string>
+    <string name="dialog_no_paired_devices">No paired Bluetooth devices found.\nPlease pair your ESP32 in System Settings first.</string>
+    <string name="btn_open_settings">Bluetooth Settings</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Permissions -->
+    <string name="permission_required_title">Bluetooth Permission Required</string>
+    <string name="permission_required_desc">This application requires Bluetooth permissions to connect to your ESP32 MyoWare 2.0 EMG sensor module.</string>
+    <string name="btn_grant_permissions">Grant Permissions</string>
+    <string name="prompt_enable_bluetooth">Please enable Bluetooth to connect to your Mind Mirror device.</string>
+
+    <!-- EMG States -->
+    <string name="state_idle">IDLE</string>
+    <string name="state_fire">FIRE</string>
+    <string name="state_yes">YES</string>
+    <string name="state_no">NO</string>
+    <string name="state_water">WATER</string>
+    <string name="state_help">HELP</string>
+    <string name="state_food">FOOD</string>
+    <string name="state_pain">PAIN</string>
+    <string name="state_medicine">MEDICINE</string>
+    <string name="state_bathroom">BATHROOM</string>
+    <string name="state_not_detected">NOT DETECTED</string>
+
+    <string name="state_desc_idle">Resting / Monitoring</string>
+    <string name="state_desc_fire">Emergency Fire Hazard Alert!</string>
+    <string name="state_desc_yes">Affirmation Signal Received</string>
+    <string name="state_desc_no">Negation Signal Received</string>
+    <string name="state_desc_water">Hydration Request</string>
+    <string name="state_desc_help">Urgent Assistance Needed!</string>
+    <string name="state_desc_food">Hungry / Meal Request</string>
+    <string name="state_desc_pain">Discomfort / Pain Alert</string>
+    <string name="state_desc_medicine">Medication Request</string>
+    <string name="state_desc_bathroom">Restroom Assistance Needed</string>
+    <string name="state_desc_not_detected">Signal outside defined range</string>
+
+    <!-- Audio / TTS Settings -->
+    <string name="tts_enabled">Speech output enabled</string>
+    <string name="tts_disabled">Speech output muted</string>
+    
+    <string name="last_update">Last Signal: %1$s</string>
+    <string name="no_signals_yet">Waiting for EMG signal…</string>
+</resources>
